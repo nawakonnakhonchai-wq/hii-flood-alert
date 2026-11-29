@@ -6,19 +6,19 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    100.5018,
-                    13.7563
+                    99.65859,
+                    8.993955
                 ]
             },
             "properties": {
-                "station_code": "NO_DATA",
-                "station_name": "กำลังปรับปรุงข้อมูล / ไม่พบข้อมูลในระบบขณะนี้",
-                "tambon": "-",
-                "amphoe": "-",
-                "province": "-",
-                "sum_rainfall_48h": 0,
-                "agency": "-",
-                "latest_rainfall_datetime": "-"
+                "station_code": "FOP059",
+                "station_name": "ชุมชนตำบลคลองสระ (น้ำตกภูริน)",
+                "tambon": "ต.คลองสระ",
+                "amphoe": "อ.กาญจนดิษฐ์",
+                "province": "จ.สุราษฎร์ธานี",
+                "sum_rainfall_48h": 150.8,
+                "agency": "มูลนิธิอาสาเพื่อนพึ่ง (ภาฯ) ยามยาก สภากาชาดไทย",
+                "latest_rainfall_datetime": "2026-11-29T14:00:00+07:00"
             }
         }
     ]
